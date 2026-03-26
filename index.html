@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>João Pedro — Designer Gráfico</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- CURSOR CUSTOM -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- LOADER -->
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <span>J</span><span>P</span>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-logo">
+            <span class="logo-text">João Pedro</span>
+            <span class="logo-dot"></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="nav-link active">Início</a></li>
+            <li><a href="#about" class="nav-link">Sobre</a></li>
+            <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
+            <li><a href="#services" class="nav-link">Serviços</a></li>
+            <li><a href="#contact" class="nav-link">Contato</a></li>
+        </ul>
+        <div class="nav-cta">
+            <a href="#contact" class="btn-cta">Vamos conversar</a>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#home" class="mobile-link">Início</a></li>
+            <li><a href="#about" class="mobile-link">Sobre</a></li>
+            <li><a href="#portfolio" class="mobile-link">Portfólio</a></li>
+            <li><a href="#services" class="mobile-link">Serviços</a></li>
+            <li><a href="#contact" class="mobile-link">Contato</a></li>
+        </ul>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-shape shape-1"></div>
+            <div class="hero-shape shape-2"></div>
+            <div class="hero-shape shape-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge reveal">
+                <span class="badge-dot"></span>
+                Disponível para projetos
+            </div>
+            <h1 class="hero-title reveal">
+                Criando marcas<br>
+                <em>que ficam</em><br>
+                na memória
+            </h1>
+            <p class="hero-subtitle reveal">
+                Designer gráfico especializado em identidade visual,<br>
+                branding e design editorial com mais de 8 anos de experiência.
+            </p>
+            <div class="hero-actions reveal">
+                <a href="#portfolio" class="btn-primary">Ver projetos</a>
+                <a href="https://wa.me/5582993339949?text=Olá%20João%20Pedro!%20Vim%20pelo%20seu%20portfólio%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto."
+                   class="btn-whatsapp" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                    </svg>
+                    Chamar no WhatsApp
+                </a>
+            </div>
+            <div class="hero-stats reveal">
+                <div class="stat">
+                    <span class="stat-number" data-target="00">0</span>
+                    <span class="stat-label">Projetos entregues</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-target="00">0</span>
+                    <span class="stat-label">Clientes satisfeitos</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-target="00">0</span>
+                    <span class="stat-label">Anos de experiência</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual reveal">
+            <div class="hero-photo-wrapper">
+                <div class="hero-photo-glow"></div>
+                <div class="hero-photo-ring ring-outer"></div>
+                <div class="hero-photo-ring ring-inner"></div>
+                <div class="hero-photo-frame">
+                    <img src="/img/IMG_6654.PNG" alt="João Pedro — Designer Gráfico" class="hero-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="hero-photo-fallback">
+                        <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="60" cy="44" r="26" fill="rgba(233,69,96,0.18)" stroke="rgba(233,69,96,0.35)" stroke-width="2"/>
+                            <circle cx="60" cy="44" r="16" fill="rgba(233,69,96,0.25)"/>
+                            <ellipse cx="60" cy="96" rx="38" ry="22" fill="rgba(233,69,96,0.12)" stroke="rgba(233,69,96,0.25)" stroke-width="2"/>
+                            <text x="60" y="52" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Playfair Display, serif" font-size="18" font-weight="700">JP</text>
+                        </svg>
+                        <span>Adicione sua foto em<br><code><img src="img/IMG_6654.PNG"></img></code></span>
+                    </div>
+                </div>
+                <div class="hero-photo-badge badge-exp">
+                    <strong>0+</strong>
+                    <span>Anos de exp.</span>
+                </div>
+                <div class="hero-photo-badge badge-proj">
+                    <div class="badge-proj-inner">
+                        <div class="badge-check">✓</div>
+                        <div>
+                            <strong>120 projetos</strong>
+                            <span>entregues</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="floating-tag tag-1"><span>Branding</span></div>
+                <div class="floating-tag tag-2"><span>UI Design</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <span>Branding</span>
+            <span class="sep">✦</span>
+            <span>Identidade Visual</span>
+            <span class="sep">✦</span>
+            <span>Posicionamento de Marca</span>
+            <span class="sep">✦</span>
+            <span>Direção Criativa</span>
+            <span class="sep">✦</span>
+            <span>Estratégia de Marca</span>
+            <span class="sep">✦</span>
+            <span>Construção de Marca</span>
+            <span class="sep">✦</span>
+            <span>Packaging</span>
+            <span class="sep">✦</span>
+            <span>Branding</span>
+            <span class="sep">✦</span>
+            <span>Identidade Visual</span>
+            <span class="sep">✦</span>
+            <span>Posicionamento de Marca</span>
+            <span class="sep">✦</span>
+            <span>Direção Criativa</span>
+            <span class="sep">✦</span>
+            <span>Estratégia de Marca</span>
+            <span class="sep">✦</span>
+            <span>Construção de Marca</span>
+            <span class="sep">✦</span>
+            <span>Identidade Visual</span>
+            <span class="sep">✦</span>
+        </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-visual reveal">
+                    <div class="about-img-wrapper">
+                        <div class="about-img-placeholder">
+                            <div class="about-img-inner">
+                                <div class="about-avatar">JP</div>
+                            </div>
+                        </div>
+                        <div class="about-badge-float">
+                            <div class="badge-icon">★</div>
+                            <div class="badge-info">
+                                <strong>Top Designer</strong>
+                                <span>Behance 2024</span>
+                            </div>
+                        </div>
+                        <div class="about-experience-float">
+                            <strong>0+</strong>
+                            <span>Anos criando</span>
+                        </div>
+                    </div>
+                    <div class="tools-grid">
+                        <div class="tool-item" title="Canva">Cv</div>
+                        <div class="tool-item" title="Canva">Cv</div>
+                        <div class="tool-item" title="Canva">Cv</div>
+                        <div class="tool-item" title="Canva">Cv</div>
+                        <div class="tool-item" title="Canva">Cv</div>
+                        <div class="tool-item" title="Canva">Cv</div>
+                    </div>
+                </div>
+                <div class="about-content reveal">
+                    <div class="section-tag">Sobre mim</div>
+                    <h2 class="section-title">
+                        Design é a arte de<br>
+                        <em>resolver problemas</em><br>
+                        com beleza
+                    </h2>
+                    <p class="about-text">
+                        Olá! Sou o João Pedro, Atuo com desenvolvimento de identidades visuais estratégia, criação de briefing e Construção de marcas com propósito.
+                    </p>
+                    <p class="about-text">
+                        Também produzo corrosséis focados em conversão, pensados para atrair, engajar e vender.
+                    </p>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Branding</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Design Editorial</span>
+                                <span>88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="88"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Identidade Visual</span>
+                                <span>82%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="82"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Estratégia de Marca</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="75"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn-primary">Trabalhe comigo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-tag">Portfólio</div>
+                <h2 class="section-title">Projetos selecionados</h2>
+                <p class="section-subtitle">Uma curadoria dos meus trabalhos mais relevantes</p>
+            </div>
+            <div class="portfolio-filter reveal">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="branding">Branding</button>
+                <button class="filter-btn" data-filter="editorial">Editorial</button>
+                <button class="filter-btn" data-filter="digital">Digital</button>
+                <button class="filter-btn" data-filter="packaging">Packaging</button>
+            </div>
+            <div class="portfolio-grid" id="portfolioGrid">
+
+                <div class="portfolio-item reveal" data-category="branding">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <span class="portfolio-cat">João Proj</span>
+                                    <h3>Proj João</h3>
+                                    <p>João</p>
+                                    <a href="#" class="portfolio-link">Ver projeto →</a>
+                                </div>
+                            </div>
+                            <div class="portfolio-mock branding-mock">
+                                <div class="brand-circle"></div>
+                                <div class="brand-lines">
+                                    <div class="brand-line"></div>
+                                    <div class="brand-line short"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-meta">
+                            <h3>Proj João</h3>
+                            <span>João</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item reveal large" data-category="editorial">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <span class="portfolio-cat">Proj joão</span>
+                                    <h3>João</h3>
+                                    <p>João</p>
+                                    <a href="#" class="portfolio-link">Ver projeto →</a>
+                                </div>
+                            </div>
+                            <div class="portfolio-mock editorial-mock">
+                                <div class="magazine-page">
+                                    <div class="mag-header"></div>
+                                    <div class="mag-body">
+                                        <div class="mag-col"></div>
+                                        <div class="mag-col"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-meta">
+                            <h3>Proj João</h3>
+                            <span>João</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item reveal" data-category="digital">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <span class="portfolio-cat">João</span>
+                                    <h3>Proj João</h3>
+                                    <p>João</p>
+                                    <a href="#" class="portfolio-link">Ver projeto →</a>
+                                </div>
+                            </div>
+                            <div class="portfolio-mock digital-mock">
+                                <div class="phone-frame">
+                                    <div class="phone-screen">
+                                        <div class="screen-header"></div>
+                                        <div class="screen-card"></div>
+                                        <div class="screen-rows">
+                                            <div class="screen-row"></div>
+                                            <div class="screen-row"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-meta">
+                            <h3>Proj João</h3>
+                            <span>João</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item reveal" data-category="packaging">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <span class="portfolio-cat">João</span>
+                                    <h3>Proj João</h3>
+                                    <p>Proj</p>
+                                    <a href="#" class="portfolio-link">Ver projeto →</a>
+                                </div>
+                            </div>
+                            <div class="portfolio-mock packaging-mock">
+                                <div class="box-3d">
+                                    <div class="box-face top"></div>
+                                    <div class="box-face front"></div>
+                                    <div class="box-face side"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-meta">
+                            <h3>Proj João</h3>
+                            <span>João</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item reveal large" data-category="branding">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <span class="portfolio-cat">João</span>
+                                    <h3>João proj</h3>
+                                    <p>Proj</p>
+                                    <a href="#" class="portfolio-link">Ver projeto →</a>
+                                </div>
+                            </div>
+                            <div class="portfolio-mock arch-mock">
+                                <div class="arch-symbol">
+                                    <div class="arch-arc"></div>
+                                    <div class="arch-base"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-meta">
+                            <h3>Proj João</h3>
+                            <span>João</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item reveal" data-category="digital">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img" style="background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <span class="portfolio-cat">João</span>
+                                    <h3>Proj João</h3>
+                                    <p>João</p>
+                                    <a href="#" class="portfolio-link">Ver projeto →</a>
+                                </div>
+                            </div>
+                            <div class="portfolio-mock social-mock">
+                                <div class="social-grid">
+                                    <div class="social-cell c1"></div>
+                                    <div class="social-cell c2"></div>
+                                    <div class="social-cell c3"></div>
+                                    <div class="social-cell c4"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-meta">
+                            <h3>Proj João</h3>
+                            <span>João</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-tag">Serviços</div>
+                <h2 class="section-title">O que posso fazer<br><em>por você</em></h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M24 8L40 16V32L24 40L8 32V16L24 8Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                            <circle cx="24" cy="24" r="6" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <div class="service-number">01</div>
+                    <h3>Branding </h3>
+                    <p>Criação de marcas com propósito — logo, manual de marca, papelaria e sistema visual completo que representa sua essência.</p>
+                    <ul class="service-list">
+                        <li>Logotipo e variações</li>
+                        <li>Manual da marca</li>
+                        <li>Papelaria corporativa</li>
+                        <li>Sistema visual</li>
+                    </ul>
+                    <div class="service-arrow">→</div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <rect x="6" y="8" width="36" height="28" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M14 16H34M14 22H28M14 28H22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="service-number">02</div>
+                    <h3>Design Editorial</h3>
+                    <p>Projetos gráficos para revistas, livros, catálogos e relatórios com diagramação impecável e hierarquia visual clara.</p>
+                    <ul class="service-list">
+                        <li>Revistas e catálogos</li>
+                        <li>Livros e e-books</li>
+                        <li>Relatórios anuais</li>
+                        <li>Materiais institucionais</li>
+                    </ul>
+                    <div class="service-arrow">→</div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <rect x="10" y="6" width="20" height="36" rx="3" stroke="currentColor" stroke-width="2"/>
+                            <rect x="32" y="14" width="10" height="22" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="20" cy="37" r="2" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <div class="service-number">03</div>
+                    <h3>Design Digital</h3>
+                    <p>Interfaces intuitivas e experiências digitais centradas no usuário para web e mobile com foco em usabilidade e estética.</p>
+                    <ul class="service-list">
+                        <li>Design de interfaces</li>
+                        <li>Prototipagem</li>
+                        <li>Design systems</li>
+                        <li>Social media</li>
+                    </ul>
+                    <div class="service-arrow">→</div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M8 24C8 24 12 14 24 14C36 14 40 24 40 24C40 24 36 34 24 34C12 34 8 24 8 24Z" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="24" cy="24" r="5" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <div class="service-number">04</div>
+                    <h3>Identidade Visual</h3>
+                    <p>Design de embalagens que comunicam valores da marca, encantam no ponto de venda e criam experiências de unboxing memoráveis.</p>
+                    <ul class="service-list">
+                        <li>Embalagens primárias</li>
+                        <li>Rótulos</li>
+                        <li>Sistema visual</li>
+                        <li>Mockups 3D</li>
+                    </ul>
+                    <div class="service-arrow">→</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-tag">Depoimentos</div>
+                <h2 class="section-title">O que dizem<br><em>os clientes</em></h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-quote">"</div>
+                    <p>Trabalho muito bacana, moderno e ágil. Sempre entende muito bem o que preciso.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MR</div>
+                        <div class="author-info">
+                            <strong>Henrique</strong>
+                            <span>Igreja Farol</span>
+                        </div>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal featured">
+                    <div class="testimonial-quote">"</div>
+                    <p>A identidade visual do ateliê do Saber foii desenvolvida pelo designer João Pedro, e eu só tenho gratidão pelo trabalho realizado.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">CP</div>
+                        <div class="author-info">
+                            <strong>Jennifer</strong>
+                            <span>Ateliê do Saber</span>
+                        </div>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-quote">"</div>
+                    <p> João é sinônimo de sensibilidade, falando exatamente da minha identidade visual foi singular, foi autentico e divertido do jeito que eu imaginei. seu trabalho é surpreendente.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JL</div>
+                        <div class="author-info">
+                            <strong>Jaciara Amorim</strong>
+                            <span>Espaço Reflorecer</span>
+                        </div>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <div class="section-tag">Contato</div>
+                    <h2 class="section-title">Vamos criar algo<br><em>incrível juntos</em></h2>
+                    <p class="contact-text">Tem um projeto em mente? Adoraria ouvir sobre ele. Preencha o formulário ou entre em contato pelos canais abaixo.</p>
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <path d="M3 8L10.89 13.26C11.2187 13.4793 11.6049 13.5963 12 13.5963C12.3951 13.5963 12.7813 13.4793 13.11 13.26L21 8M5 19H19C20.1046 19 21 18.1046 21 17V7C21 5.89543 20.1046 5 19 5H5C3.89543 5 3 5.89543 3 7V17C3 18.1046 3.89543 19 5 19Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>E-mail</strong>
+                                <span>joaopedro@designer.com.br</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9C9.5 7.62 10.62 6.5 12 6.5C13.38 6.5 14.5 7.62 14.5 9C14.5 10.38 13.38 11.5 12 11.5Z" stroke="currentColor" stroke-width="1.5"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Localização</strong>
+                                <span>São Brás, AL — Brasil</span>
+                            </div>
+                        </div>
+                        <a class="contact-item contact-item-link"
+                           href="https://wa.me/5582993339949?text=Olá%20João%20Pedro!%20Vim%20pelo%20seu%20portfólio%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto."
+                           target="_blank" rel="noopener noreferrer">
+                            <div class="contact-icon whatsapp-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>WhatsApp</strong>
+                                <span>+55 (82) 993339949 </span>
+                            </div>
+                        </a>
+                    </div>
+                    <a href="https://wa.me/5582993339949?text=Olá%20João%20Pedro!%20Vim%20pelo%20seu%20portfólio%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto."
+                       class="btn-whatsapp btn-whatsapp-full" target="_blank" rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                        </svg>
+                        Conversar pelo WhatsApp
+                    </a>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Behance">Be</a>
+                        <a href="#" class="social-link" aria-label="Instagram">In</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">Li</a>
+                        <a href="#" class="social-link" aria-label="Dribbble">Dr</a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper reveal">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Seu nome</label>
+                            <input type="text" id="name" name="name" placeholder="Como posso te chamar?" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Tipo de projeto</label>
+                            <select id="service" name="service">
+                                <option value="">Selecione um serviço...</option>
+                                <option value="branding">Branding </option>
+                                <option value="editorial">Design Editorial</option>
+                                <option value="digital">Design Digital</option>
+                                <option value="packaging">Identidade Visual</option>
+                                <option value="outro">Outro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensagem</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Conte-me sobre seu projeto..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary btn-full">
+                            <span>Enviar mensagem</span>
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                        <div class="form-success" id="formSuccess">
+                            Mensagem enviada! Entrarei em contato em breve. ✓
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-logo">
+                    <span class="logo-text">João Pedro</span>
+                    <span class="logo-dot"></span>
+                    <p>Designer Gráfico · Alagoas</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Início</a>
+                    <a href="#about">Sobre</a>
+                    <a href="#portfolio">Portfólio</a>
+                    <a href="#services">Serviços</a>
+                    <a href="#contact">Contato</a>
+                </div>
+                <div class="footer-copy">
+                    <p>© 2026 João Pedro. Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP FLOAT -->
+    <a href="https://wa.me/5582993339949?text=Olá%20João%20Pedro!%20Vim%20pelo%20seu%20portfólio%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto."
+       class="whatsapp-float"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Fale pelo WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        <span class="whatsapp-tooltip">Fale pelo WhatsApp</span>
+    </a>
+
+    <!-- SCROLL TO TOP -->
+    <button class="scroll-top" id="scrollTop" aria-label="Voltar ao topo">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
